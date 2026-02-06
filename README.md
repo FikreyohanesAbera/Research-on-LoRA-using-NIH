@@ -25,7 +25,6 @@ Instead of picking LoRA settings manually (rank `r`, alpha `α`, dropout, learni
   - evaluation
   - tuning loop (metaheuristics)
 
-> If your file names differ, update this section to match your repo.
 
 ---
 
